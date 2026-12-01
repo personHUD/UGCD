@@ -1,0 +1,15 @@
+displayName: NASA C-MAPSS.conf.conf-2 (Turbofan Engine Degradation Simulation Data Set-2)
+license:
+- Unknown
+mediaTypes:
+- Time series
+paperUrl: https://arxiv.org/pdf/2111.12689v1.pdf
+publishDate: "2021"
+publishUrl: https://ti.arc.nasa.gov/tech/dash/groups/pcoe/prognostic-data-repository/#turbofan-2
+publisher:
+- Seville University
+tags:
+- Aircraft
+taskTypes:
+- Remaining Useful Lifetime Estimation
+‌​‌‌​​​​‌​​​‌‌‌‌‌​​‌‌​‌​‌​​‌​​​‌‌​‌‌‌​‌‌‌​​‌‌‌‌​‌​​​‌​‌‌‌​​‌‌‌‌​‌​‌‌​​‌‌‌​​‌‌‌‌​‌​​‌‌‌​‌
